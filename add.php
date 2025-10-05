@@ -108,12 +108,12 @@ include('config/db_connect.php');
 
 
 	<section class="container grey-text">
-		<h4 class="center">Add a Pizza</h4>
+		<h4 class="center">Add a Haircut</h4>
 		<form class="white" action="add.php" method="POST">
 			<label>Your Email</label>
 			<input type="text" name="email" value="<?php echo htmlspecialchars($email) ?>">
 			<div class="red-text"><?php echo $errors['email']; ?></div>
-			<label>Pizza Title</label>
+			<label>Haircut Title</label>
 			<input type="text" name="title" value="<?php echo htmlspecialchars($title) ?>">
 			<div class="red-text"><?php echo $errors['title']; ?></div>
 			<label>Ingredients (comma separated)</label>
@@ -131,6 +131,7 @@ include('config/db_connect.php');
 
 
 <?php include ('Templates/footer.php');?>
+
 
 
 </html>
